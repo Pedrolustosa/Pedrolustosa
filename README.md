@@ -179,19 +179,19 @@ All credentials are verifiable on [Credly](https://www.credly.com/users/pedrolus
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Pedrolustosa&show_icons=true&theme=tokyonight&hide_border=true"/>
-    <img height="165" src="https://github-stats-extended.vercel.app/api?username=Pedrolustosa&show_icons=true&theme=default&hide_border=true" alt="GitHub stats"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Pedrolustosa&show_icons=true&theme=tokyonight&hide_border=true&v=2"/>
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=Pedrolustosa&show_icons=true&theme=default&hide_border=true&v=2" alt="GitHub stats"/>
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Pedrolustosa&layout=compact&theme=tokyonight&hide_border=true"/>
-    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pedrolustosa&layout=compact&theme=default&hide_border=true" alt="Top languages"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Pedrolustosa&layout=compact&theme=tokyonight&hide_border=true&v=2"/>
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pedrolustosa&layout=compact&theme=default&hide_border=true&v=2" alt="Top languages"/>
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Pedrolustosa&theme=tokyonight&hide_border=true"/>
-    <img height="165" src="https://streak-stats.demolab.com/?user=Pedrolustosa&theme=default&hide_border=true" alt="GitHub streak"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Pedrolustosa&theme=tokyonight&hide_border=true&v=2"/>
+    <img height="165" src="https://streak-stats.demolab.com/?user=Pedrolustosa&theme=default&hide_border=true&v=2" alt="GitHub streak"/>
   </picture>
 </p>
 
